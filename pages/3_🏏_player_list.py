@@ -104,7 +104,8 @@ if player:
         st.write(data[disp_col][:])
 
     except IndexError:
-        st.info(player + " is not in player stats database you are referring to")
+        stats_op_lower = stats_op.lower()
+        st.info(player + f" is not in {stats_op_lower} database you are referring to")
     except ValueError:
         st.warning("Please enter a player name.")
 
