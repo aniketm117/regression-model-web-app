@@ -205,19 +205,19 @@ with clmn2:
 clmn3, clmn4, clmn5 = st.columns(3)
 
 with clmn3:
-    st.page_link("pages/1_📊_IPL_player_stats.py",
+    st.page_link("pages/3_📊_IPL_player_stats.py",
                  label="Top 5 Batsmen",
                  icon="📊",
                  use_container_width=True)
 
 with clmn4:
-    st.page_link("pages/2_📈_charts.py",
+    st.page_link("pages/1_📈_charts.py",
                  label="See Data Viz",
                  icon="🧙",
                  use_container_width=True)
 
 with clmn5:
-    st.page_link("pages/3_🏏_player_list.py",
+    st.page_link("pages/2_🏏_player_list.py",
                  label="The Players",
                  icon="🦗",
                  use_container_width=True)
