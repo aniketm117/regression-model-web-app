@@ -80,7 +80,7 @@ try:
     optionLow = option.lower()
     option2Low = option_2.lower()
 
-    st.subheader(f"🏟️ The linear regression of {optionLow} and {option2Low} for "
+    st.subheader(f"🏟️ Linear regression of {optionLow} and {option2Low} for "
                  f"{', '.join(plyrRole_col)} playing role(s).")
 
 except ValueError:
