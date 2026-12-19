@@ -183,7 +183,7 @@ with clmn2:
 
         with st.popover(label=f"Intercept : {str(coef_intercp)}",
                         use_container_width=True):
-            st.write(" The intercept in a linear regression model is the predicted "
+            st.write("The intercept in a linear regression model is the predicted "
                      f"value of the dependent variable ({option_2}) when the \n"
                      f"independent variable ({option}) is zero")
 
